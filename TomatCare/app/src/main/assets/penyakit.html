@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d2b">
+<title data-i18n="page.diseases">Data Penyakit - TomatoCare</title>
+<link rel="stylesheet" href="css/penyakit.css?v=20261226g">
+<link rel="stylesheet" href="css/nav.css?v=20261227d">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/desktop.css?v=20261226g">
+<link rel="stylesheet" href="css/modern.css?v=20261227a">
+<link rel="stylesheet" href="css/forest-theme.css?v=20261227l">
+<script src="js/account-data.js"></script>
+<script src="js/theme.js"></script>
+</head>
+<body class="diseases-page">
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon">
+            <img src="images/farmer-cartoon.jpg" alt="" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 8c-5.2 0-8 3.2-8 7a6 6 0 0 0 6 6h4a6 6 0 0 0 6-6c0-3.8-2.8-7-8-7Z"/>
+                <path d="M12 8c-1.6-2-3.6-2.7-5.5-2.4.7 2 2.5 3.2 5.5 3.2 1.6-2 3.6-2.7 5.5-2.4-.7 2-2.5 3.2-5.5 3.2"/>
+            </svg>
+        </div>
+        <div>
+            <h2>TomatoCare</h2>
+            <small data-i18n="brand.tagline">Plant Health Assistant</small>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="appSidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+</header>
+
+<main class="container">
+
+    <div class="page-heading">
+        <span class="eyebrow" data-i18n="diseases.eyebrow">DATABASE TANAMAN TOMAT</span>
+        <h1 data-i18n="diseases.title">Data Penyakit</h1>
+        <p data-i18n="diseases.description">Kenali berbagai jenis penyakit yang terdapat pada tanaman tomat.</p>
+    </div>
+
+    <section class="summary">
+        <div class="summary-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 4c-9 0-14 4-14 11a6 6 0 0 0 6 6c7 0 10-6 8-17Z"/><path d="M4 21c3-5 7-9 13-13"/></svg>
+        </div>
+        <div>
+            <h3 data-i18n="diseases.infoTitle">Informasi Penyakit</h3>
+            <p data-i18n="diseases.infoText" data-i18n-count="6">Database sistem pakar TomatoCare menggunakan 6 jenis penyakit tanaman tomat.</p>
+        </div>
+    </section>
+
+    <div class="section-heading">
+        <h3 data-i18n="diseases.listTitle">Daftar Penyakit</h3>
+        <span id="jumlahPenyakit" data-i18n="diseases.count" data-i18n-count="6">6 Penyakit</span>
+    </div>
+
+    <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="searchPenyakit"
+        data-i18n-placeholder="diseases.searchPlaceholder" placeholder="Cari nama atau kode penyakit...">
+    </div>
+
+    <section class="prevention-section">
+        <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/><path d="M12 8v4l3 2"/></svg>
+            <span data-i18n="diseases.preventionTitle">Langkah Pencegahan Umum</span>
+        </h3>
+        <ul>
+            <li data-i18n="diseases.preventionItem1">Gunakan benih atau bibit sehat serta varietas yang tahan penyakit.</li>
+            <li data-i18n="diseases.preventionItem2">Jaga jarak tanam, sirkulasi udara, kebersihan gulma, dan sanitasi alat kebun.</li>
+            <li data-i18n="diseases.preventionItem3">Siram pangkal tanaman pada pagi hari dan hindari membasahi daun.</li>
+            <li data-i18n="diseases.preventionItem4">Lakukan rotasi tanaman dan segera singkirkan bagian tanaman yang bergejala.</li>
+        </ul>
+    </section>
+
+    <div id="daftarPenyakit" class="disease-list"></div>
+
+    <div id="kosong" class="empty hidden">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5M8 11h5"/></svg>
+        <h3 data-i18n="diseases.emptyTitle">Data tidak ditemukan</h3>
+        <p data-i18n="diseases.emptyText">Coba gunakan kata kunci yang berbeda.</p>
+    </div>
+
+    <section class="prior-info">
+        <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>
+            <span data-i18n="diseases.priorTitle">Informasi Nilai Prior</span>
+        </h3>
+        <p data-i18n="diseases.priorText">Setiap penyakit memiliki nilai prior sebesar 0,1667 atau sekitar 16,67%.</p>
+        <div class="prior-bar">
+            <div></div>
+        </div>
+        <small data-i18n="diseases.totalPrior">Total probabilitas prior = 1,0000 (100%).</small>
+    </section>
+
+    <section class="note">
+        <strong data-i18n="diseases.noteTitle">Catatan:</strong>
+        <p data-i18n="diseases.noteText">Nilai prior merupakan estimasi dengan pembagian sama rata karena belum tersedia data frekuensi kasus penyakit. Nilai ini dapat diperbarui setelah validasi pakar.</p>
+    </section>
+
+</main>
+
+<button class="sidebar-backdrop" id="sidebarBackdrop" type="button" aria-label="Tutup menu" hidden></button>
+<nav class="bottom-nav" id="appSidebar" aria-label="Menu utama" aria-labelledby="sidebarBrand">
+    <a class="sidebar-brand" id="sidebarBrand" href="beranda.html" onclick="return checkPage('beranda.html')">
+        <span class="sidebar-logo-mark" aria-hidden="true">
+            <img src="images/farmer-cartoon.jpg" alt="">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 8c-5.2 0-8 3.2-8 7a6 6 0 0 0 6 6h4a6 6 0 0 0 6-6c0-3.8-2.8-7-8-7Z"/>
+                <path d="M12 8c-1.6-2-3.6-2.7-5.5-2.4.7 2 2.5 3.2 5.5 3.2 1.6-2 3.6-2.7 5.5-2.4-.7 2-2.5 3.2-5.5 3.2"/>
+            </svg>
+        </span>
+        <span><strong>TomatoCare</strong><small data-i18n="brand.tagline">Plant Health Assistant</small></span>
+    </a>
+    <div class="sidebar-links">
+        <a href="beranda.html" onclick="return checkPage('beranda.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-7h6v7"/></svg><span data-i18n="nav.home">Beranda</span>
+        </a>
+        <a href="diagnosis.html" onclick="return checkPage('diagnosis.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v7l-4.5 7.5A2.3 2.3 0 0 0 7.5 21h9a2.3 2.3 0 0 0 2-3.5L14 10V3M8 16h8"/></svg><span data-i18n="nav.diagnosis">Diagnosis</span>
+        </a>
+        <a href="penyakit.html" class="active" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-9 0-14 4-14 11a6 6 0 0 0 6 6c7 0 10-6 8-17Z"/><path d="M4 21c3-5 7-9 13-13"/></svg><span data-i18n="nav.diseases">Penyakit</span>
+        </a>
+        <a href="riwayat.html" onclick="return checkPage('riwayat.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h6m-6 3h4"/></svg><span data-i18n="nav.history">Riwayat</span>
+        </a>
+        <a href="tentang.html" onclick="return checkPage('tentang.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span data-i18n="nav.account">Akun</span>
+        </a>
+    </div>
+    <div class="sidebar-footer">
+        <button type="button" class="sidebar-logout" id="sidebarLogout">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span data-i18n="account.logout">Keluar</span>
+        </button>
+    </div>
+</nav>
+
+<script src="js/navigation.js?v=20261226b"></script>
+<script src="js/data.js?v=20261227b"></script>
+<script src="js/lang.js"></script>
+<script src="js/reminder.js"></script>
+<script src="js/penyakit.js?v=20261227h"></script>
+
+</body>
+</html>

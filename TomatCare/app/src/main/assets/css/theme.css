@@ -1,0 +1,232 @@
+html.dark-theme{
+    color-scheme:dark;
+}
+
+html.dark-theme body{
+    background:#101814;
+    color:#e0e9e2;
+}
+
+html.dark-theme .profile-btn{
+    color:#f2f7f3;
+}
+
+html.dark-theme .section-title h3,
+html.dark-theme .heading h1,
+html.dark-theme .heading h3,
+html.dark-theme .page-heading h1,
+html.dark-theme .page-heading h3,
+html.dark-theme .disease-title h3,
+html.dark-theme .prior-info h3,
+html.dark-theme .history-heading h3,
+html.dark-theme .history-top h3,
+html.dark-theme .empty h3,
+html.dark-theme .account-group>h2,
+html.dark-theme .card h3,
+html.dark-theme .hero h1,
+html.dark-theme #hasil h2{
+    color:#d5ead9;
+}
+
+html.dark-theme .section-title span,
+html.dark-theme .heading p,
+html.dark-theme .page-heading p,
+html.dark-theme .history-card p,
+html.dark-theme .card p,
+html.dark-theme .hero p,
+html.dark-theme .summary p,
+html.dark-theme .disease-title p,
+html.dark-theme .disease-description,
+html.dark-theme .prior-info p,
+html.dark-theme .note p,
+html.dark-theme .footer small,
+html.dark-theme .info-list dt,
+html.dark-theme .prior-info small{
+    color:#b0beb4;
+}
+
+html.dark-theme .stat-card,
+html.dark-theme .menu-card,
+html.dark-theme .tips,
+html.dark-theme .history-card,
+html.dark-theme .empty,
+html.dark-theme .card,
+html.dark-theme .form-box,
+html.dark-theme .disease-card,
+html.dark-theme .prior-info,
+html.dark-theme .gejala-item,
+html.dark-theme .account-card,
+html.dark-theme #hasil{
+    background:#1b2820;
+    border-color:#2d4033;
+    color:#e0e9e2;
+    box-shadow:0 8px 24px #00000028;
+}
+
+html.dark-theme .summary,
+html.dark-theme .info,
+html.dark-theme .hasil-card,
+html.dark-theme .history-card .result{
+    background:#22352a;
+    border-color:#344b3b;
+}
+
+html.dark-theme .gejala-item p,
+html.dark-theme .hasil-card p,
+html.dark-theme .info p,
+html.dark-theme .summary h3{
+    color:#d3e2d6;
+}
+
+html.dark-theme .gejala-item b,
+html.dark-theme .info b,
+html.dark-theme .hasil-card h3,
+html.dark-theme .data-row b,
+html.dark-theme .history-card .result{
+    color:#9cdbab;
+}
+
+html.dark-theme .gejala-item:has(input:checked){
+    background:#263c2d;
+    border-color:#6cab78;
+}
+
+html.dark-theme .section-heading span,
+html.dark-theme .history-heading span,
+html.dark-theme .history-top span,
+html.dark-theme .code,
+html.dark-theme .prior,
+html.dark-theme .history-card .result{
+    background:#263c2d;
+    color:#a6e2b2;
+}
+
+html.dark-theme #jumlahDipilih{
+    background:#263c2d;
+    color:#a6e2b2;
+}
+
+html.dark-theme .search-box,
+html.dark-theme input,
+html.dark-theme select,
+html.dark-theme textarea{
+    background:#17221b;
+    border-color:#35483a;
+    color:#e5eee7;
+}
+
+html.dark-theme input::placeholder{
+    color:#91a096;
+}
+
+html.dark-theme a{
+    color:#9cdbab;
+}
+
+html.dark-theme .data-row{
+    border-color:#304136;
+}
+
+html.dark-theme .note{
+    background:#382f1d;
+    border-color:#66532b;
+}
+
+html.dark-theme .note h3,
+html.dark-theme .note p,
+html.dark-theme .note strong{
+    color:#e8d39e;
+}
+
+html.dark-theme .prior-bar{
+    background:#34453a;
+}
+
+html.dark-theme .empty a{
+    background:#287346;
+    color:#fff;
+}
+
+html.dark-theme .delete-btn{
+    background:#3a2323;
+    border-color:#674040;
+    color:#ffb4aa;
+}
+
+html.dark-theme .logo h1,
+html.dark-theme .form-box h2,
+html.dark-theme label,
+html.dark-theme .subtitle,
+html.dark-theme .switch,
+html.dark-theme .footer{
+    color:#d4e4d7;
+}
+
+html.dark-theme .account-row{
+    border-color:#304136;
+}
+
+html.dark-theme .account-row h3,
+html.dark-theme .account-row strong,
+html.dark-theme .account-card h3{
+    color:#e0e9e2;
+}
+
+html.dark-theme .account-row p,
+html.dark-theme .account-row small,
+html.dark-theme .account-muted{
+    color:#adbbb0;
+}
+
+html.dark-theme .status-message{
+    color:#9cdbab;
+}
+
+html.dark-theme .info-list dd{
+    color:#9cdbab;
+}
+
+html.dark-theme .account-button,
+html.dark-theme .secondary-button{
+    background:#25382b;
+    border-color:#395541;
+    color:#b1e4bb;
+}
+
+html.dark-theme .account-form{
+    background:#17221b;
+    border-color:#35483a;
+}
+
+html.dark-theme .profile-card{
+    background:linear-gradient(135deg,#1d5034,#183526);
+}
+
+html.dark-theme .account-row{
+    color:#e0e9e2;
+}
+
+html.dark-theme .account-form input{
+    background:#17221b;
+    border-color:#35483a;
+    color:#e5eee7;
+}
+
+html.dark-theme .account-note{
+    background:#382f1d;
+    border-color:#66532b;
+    color:#e8d39e;
+}
+
+html.dark-theme .help-steps{
+    color:#c2d0c5;
+}
+
+html.dark-theme .modal-backdrop{
+    background:#000000aa;
+}
+
+html.dark-theme .modal-card{
+    background:#1b2820;
+    color:#e0e9e2;
+}

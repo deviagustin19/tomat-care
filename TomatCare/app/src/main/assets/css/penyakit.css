@@ -1,0 +1,375 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(180deg,#eaf5ed 0,#f6f8f4 280px);
+    color:#20372a;
+}
+
+.container{
+    max-width:600px;
+    margin:auto;
+    padding:22px 17px;
+}
+
+.page-heading{
+    margin-bottom:20px;
+}
+
+.eyebrow{
+    color:#398357;
+    font-size:10px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.page-heading h1{
+    font-size:26px;
+    margin:9px 0;
+    color:#174b32;
+}
+
+.page-heading p{
+    font-size:12px;
+    line-height:1.7;
+    color:#849188;
+}
+
+.summary{
+    background:linear-gradient(115deg,#e1f4e5,#f4fbf4);
+    border-radius:16px;
+    padding:17px;
+    display:flex;
+    gap:13px;
+    align-items:center;
+    margin-bottom:25px;
+    border:1px solid #d5e9d8;
+    box-shadow:0 8px 20px #183e2508;
+}
+
+.summary-icon{
+    width:45px;
+    height:45px;
+    background:white;
+    border-radius:13px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    flex-shrink:0;
+}
+
+.summary h3{
+    font-size:14px;
+    color:#174b32;
+    margin-bottom:6px;
+}
+
+.summary p{
+    font-size:11px;
+    color:#657b6b;
+    line-height:1.6;
+}
+
+.section-heading{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:13px;
+}
+
+.section-heading h3{
+    font-size:17px;
+}
+
+.section-heading span{
+    font-size:10px;
+    color:#398357;
+    background:#e1f3e6;
+    padding:7px 10px;
+    border-radius:20px;
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:white;
+    padding:0 14px;
+    border:1px solid #e2eae3;
+    border-radius:12px;
+    margin-bottom:16px;
+}
+
+.search-box span{
+    font-size:18px;
+}
+
+.search-box input{
+    width:100%;
+    border:0;
+    outline:none;
+    background:transparent;
+    padding:14px 0;
+    font-size:13px;
+    color:#20372a;
+}
+
+.search-box svg{
+    width:18px;
+    height:18px;
+    color:#819187;
+    flex-shrink:0;
+}
+
+.prevention-section{
+    margin-bottom:16px;
+    padding:16px;
+    background:#edf7ef;
+    border:1px solid #d5e8d8;
+    border-radius:15px;
+}
+
+.prevention-section h3{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#174b32;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.prevention-section h3 svg{
+    flex-shrink:0;
+}
+
+.prevention-section h3 svg{
+    width:18px;
+    height:18px;
+}
+
+.prevention-section ul{
+    display:grid;
+    gap:7px;
+    padding-left:18px;
+}
+
+.prevention-section li{
+    color:#5f7567;
+    font-size:11px;
+    line-height:1.6;
+}
+
+.disease-list{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.disease-card{
+    background:white;
+    border:1px solid #e9eee9;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 8px 22px #183e250a;
+    transition:transform .18s ease,box-shadow .18s ease;
+}
+
+.disease-card:active{
+    transform:translateY(-2px);
+}
+
+.disease-top{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.disease-icon{
+    width:45px;
+    height:45px;
+    border-radius:13px;
+    background:#e5f3e8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:23px;
+    flex-shrink:0;
+}
+
+.disease-title{
+    flex:1;
+    min-width:0;
+}
+
+.disease-title h3{
+    font-size:14px;
+    color:#174b32;
+    margin-bottom:5px;
+}
+
+.disease-title p{
+    font-size:11px;
+    color:#849188;
+}
+
+.code{
+    background:#edf5ee;
+    color:#287346;
+    padding:6px 9px;
+    border-radius:8px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.disease-description{
+    font-size:11px;
+    color:#718078;
+    line-height:1.7;
+    margin:13px 0;
+}
+
+.disease-care{
+    margin:12px 0;
+    border:1px solid #dfeade;
+    border-radius:11px;
+    background:#f7fbf7;
+    overflow:hidden;
+}
+
+.disease-care summary{
+    padding:11px 12px;
+    color:#246b45;
+    font-size:12px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.disease-care-list{
+    display:grid;
+    gap:7px;
+    margin:0 14px 10px 29px;
+    color:#68796f;
+    font-size:10px;
+    line-height:1.6;
+}
+
+.disease-care-note{
+    margin:0;
+    padding:9px 12px;
+    border-top:1px solid #e5eee6;
+    color:#8b7657;
+    background:#fffaf0;
+    font-size:9px;
+    line-height:1.6;
+}
+
+.disease-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-top:1px solid #edf1ed;
+    padding-top:11px;
+}
+
+.disease-footer small{
+    font-size:10px;
+    color:#849188;
+}
+
+.prior{
+    color:#246b45;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.prior-info{
+    margin-top:22px;
+    padding:17px;
+    background:white;
+    border-radius:15px;
+    border:1px solid #e8eee8;
+    box-shadow:0 8px 22px #183e2508;
+}
+
+.prior-info h3{
+    font-size:14px;
+    color:#174b32;
+    margin-bottom:10px;
+}
+
+.prior-info p{
+    font-size:11px;
+    line-height:1.7;
+    color:#718078;
+}
+
+.prior-bar{
+    height:9px;
+    background:#e7eee8;
+    border-radius:20px;
+    margin:13px 0;
+    overflow:hidden;
+}
+
+.prior-bar div{
+    width:16.67%;
+    height:100%;
+    background:#398357;
+    border-radius:20px;
+}
+
+.prior-info small{
+    color:#849188;
+    font-size:10px;
+}
+
+.note{
+    margin-top:13px;
+    padding:15px;
+    background:#fff5e5;
+    border-radius:12px;
+    border-left:4px solid #e5a13b;
+    box-shadow:0 6px 18px #9b641a0a;
+}
+
+.note strong{
+    color:#9b641a;
+    font-size:12px;
+}
+
+.note p{
+    color:#8b7657;
+    font-size:11px;
+    line-height:1.7;
+    margin-top:6px;
+}
+
+.empty{
+    text-align:center;
+    padding:35px 10px;
+    color:#849188;
+}
+
+.empty span{
+    font-size:35px;
+}
+
+.empty h3{
+    font-size:15px;
+    margin:10px 0;
+}
+
+.empty p{
+    font-size:11px;
+}
+
+.hidden{
+    display:none;
+}
+
