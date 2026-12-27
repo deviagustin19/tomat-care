@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d2b">
+<title data-i18n="page.home">Beranda - TomatoCare</title>
+<link rel="stylesheet" href="css/beranda.css">
+<link rel="stylesheet" href="css/nav.css?v=20261227d">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/desktop.css?v=20261226e">
+<link rel="stylesheet" href="css/modern.css?v=20261226r">
+<link rel="stylesheet" href="css/forest-theme.css?v=20261227l">
+<script src="js/account-data.js"></script>
+<script src="js/theme.js"></script>
+</head>
+<body class="home-page">
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon">
+            <img src="images/farmer-cartoon.jpg" alt="" aria-hidden="true">
+        </div>
+        <div>
+            <h2>TomatoCare</h2>
+            <small data-i18n="brand.tagline">Plant Health Assistant</small>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="appSidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+    </button>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div class="welcome-text">
+            <span data-i18n="home.welcome">SELAMAT DATANG 👋</span>
+            <h1 id="userName" data-i18n="home.greeting">Petani Hebat!</h1>
+            <p data-i18n="home.welcomeText">Jaga kesehatan tanaman tomat Anda bersama TomatoCare.</p>
+        </div>
+        <div class="tomato-illustration" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path class="tomato-fruit" d="M12 8c-5.2 0-8 3.2-8 7a6 6 0 0 0 6 6h4a6 6 0 0 0 6-6c0-3.8-2.8-7-8-7Z"/>
+                <path class="tomato-leaves" d="M12 8c-1.6-2-3.6-2.7-5.5-2.4.7 2 2.5 3.2 5.5 3.2 1.6-2 3.6-2.7 5.5-2.4-.7 2-2.5 3.2-5.5 3.2"/>
+            </svg>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-title">
+            <h3 data-i18n="home.system">Informasi Sistem</h3>
+            <span data-i18n="home.systemData">Data TomatoCare</span>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon green" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M20 4c-9 0-14 4-14 11a6 6 0 0 0 6 6c7 0 10-6 8-17Z"/><path d="M4 21c3-5 7-9 13-13"/></svg>
+                </div>
+                <h2>6</h2>
+                <p data-i18n="home.diseaseCount">Jenis Penyakit</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+                </div>
+                <h2>16</h2>
+                <p data-i18n="home.symptomCount">Data Gejala</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon red" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h17"/><path d="m7 15 4-4 3 3 6-7"/></svg>
+                </div>
+                <h2>Bayes</h2>
+                <p data-i18n="home.method">Metode Diagnosis</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="diagnosis-banner">
+        <div class="banner-content">
+            <span class="banner-eyebrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-9 0-14 4-14 11a6 6 0 0 0 6 6c7 0 10-6 8-17Z"/><path d="M4 21c3-5 7-9 13-13"/></svg>
+                <span data-i18n="home.bannerEyebrow">CEK KESEHATAN TANAMAN</span>
+            </span>
+            <h2 data-i18n="home.bannerTitle">Kenali Penyakit Tanaman Tomat Anda</h2>
+            <p data-i18n="home.bannerText">Jawab beberapa pertanyaan mengenai gejala tanaman untuk mendapatkan hasil diagnosis.</p>
+            <button onclick="goDiagnosis()" class="btn-diagnosis">
+                <span data-i18n="home.start">Mulai Diagnosis</span> <span>→</span>
+            </button>
+        </div>
+        <div class="banner-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 12v9M12 12C8 12 6 9 6 5c4 0 6 2 6 7Zm0-2c0-4 2-6 6-6 0 4-2 6-6 6ZM7 21h10l-1-5H8l-1 5Z"/></svg>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-title">
+            <h3 data-i18n="home.mainMenu">Menu Utama</h3>
+            <span data-i18n="home.explore">Jelajahi fitur</span>
+        </div>
+
+        <div class="menu-grid">
+
+            <div class="menu-card" onclick="goDiagnosis()">
+                <div class="menu-icon green" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m9 3 6 6M6 6l6-6M13 8l-6 7a3 3 0 0 0 4 4l7-7"/><path d="M5 21h15M14 17l3 3"/></svg>
+                </div>
+                <h4 data-i18n="home.diagnosisTitle">Diagnosis</h4>
+                <p data-i18n="home.diagnosisText">Periksa kondisi tanaman</p>
+            </div>
+
+            <div class="menu-card" onclick="goPenyakit()">
+                <div class="menu-icon red" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="6"/></svg>
+                </div>
+                <h4 data-i18n="home.diseasesTitle">Data Penyakit</h4>
+                <p data-i18n="home.diseasesText">Informasi penyakit tomat</p>
+            </div>
+
+            <div class="menu-card" onclick="goRiwayat()">
+                <div class="menu-icon orange" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5h6a1.5 1.5 0 0 0-3-1 1.5 1.5 0 0 0-3 1ZM9 10h6m-6 4h6m-6 4h4"/></svg>
+                </div>
+                <h4 data-i18n="home.historyTitle">Riwayat</h4>
+                <p data-i18n="home.historyText">Hasil pemeriksaan sebelumnya</p>
+            </div>
+
+            <div class="menu-card" onclick="goTentang()">
+                <div class="menu-icon blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+                </div>
+                <h4 data-i18n="home.accountTitle">Akun</h4>
+                <p data-i18n="home.accountText">Profil dan pengaturan</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="tips">
+        <div class="tips-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4m-5-6a6 6 0 1 1 6 0c-.8.6-1 1.2-1 2h-4c0-.8-.2-1.4-1-2Z"/><path d="M12 2V1M4.9 4.9l-.7-.7m15.6.7.7-.7"/></svg>
+        </div>
+        <div>
+            <h3 data-i18n="home.tipTitle">Tips Hari Ini</h3>
+            <p data-i18n="home.tipText">Periksa daun dan batang tanaman tomat secara rutin. Perubahan warna, bercak, atau layu dapat menjadi tanda gangguan kesehatan tanaman.</p>
+        </div>
+    </section>
+
+</main>
+
+<button class="sidebar-backdrop" id="sidebarBackdrop" type="button" aria-label="Tutup menu" hidden></button>
+<nav class="bottom-nav" id="appSidebar" aria-label="Menu utama" aria-labelledby="sidebarBrand">
+    <a class="sidebar-brand" id="sidebarBrand" href="beranda.html" onclick="return checkPage('beranda.html')">
+        <span class="sidebar-logo-mark" aria-hidden="true">
+            <img src="images/farmer-cartoon.jpg" alt="">
+        </span>
+        <span><strong>TomatoCare</strong><small data-i18n="brand.tagline">Plant Health Assistant</small></span>
+    </a>
+    <div class="sidebar-links">
+        <a href="beranda.html" class="active" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-7h6v7"/></svg><span data-i18n="nav.home">Beranda</span>
+        </a>
+        <a href="diagnosis.html" onclick="return checkPage('diagnosis.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v7l-4.5 7.5A2.3 2.3 0 0 0 7.5 21h9a2.3 2.3 0 0 0 2-3.5L14 10V3M8 16h8"/></svg><span data-i18n="nav.diagnosis">Diagnosis</span>
+        </a>
+        <a href="penyakit.html" onclick="return checkPage('penyakit.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-9 0-14 4-14 11a6 6 0 0 0 6 6c7 0 10-6 8-17Z"/><path d="M4 21c3-5 7-9 13-13"/></svg><span data-i18n="nav.diseases">Penyakit</span>
+        </a>
+        <a href="riwayat.html" onclick="return checkPage('riwayat.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h6m-6 3h4"/></svg><span data-i18n="nav.history">Riwayat</span>
+        </a>
+        <a href="tentang.html" onclick="return checkPage('tentang.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span data-i18n="nav.account">Akun</span>
+        </a>
+    </div>
+    <div class="sidebar-footer">
+        <button type="button" class="sidebar-logout" id="sidebarLogout">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span data-i18n="account.logout">Keluar</span>
+        </button>
+    </div>
+</nav>
+
+<script src="js/lang.js"></script>
+<script src="js/reminder.js"></script>
+<script src="js/beranda.js"></script>
+<script src="js/navigation.js?v=20261226b"></script>
+
+</body>
+</html>

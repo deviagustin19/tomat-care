@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d2b">
+<title data-i18n="page.account">Akun - TomatoCare</title>
+<link rel="stylesheet" href="css/tentang.css?v=20261226i">
+<link rel="stylesheet" href="css/nav.css?v=20261227d">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/desktop.css?v=20261226p">
+<link rel="stylesheet" href="css/modern.css?v=20261226f">
+<link rel="stylesheet" href="css/forest-theme.css?v=20261227l">
+<script src="js/account-data.js"></script>
+<script src="js/theme.js"></script>
+</head>
+<body class="account-page">
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon">
+            <img src="images/farmer-cartoon.jpg" alt="" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 8c-5.2 0-8 3.2-8 7a6 6 0 0 0 6 6h4a6 6 0 0 0 6-6c0-3.8-2.8-7-8-7Z"/>
+                <path d="M12 8c-1.6-2-3.6-2.7-5.5-2.4.7 2 2.5 3.2 5.5 3.2 1.6-2 3.6-2.7 5.5-2.4-.7 2-2.5 3.2-5.5 3.2"/>
+            </svg>
+        </div>
+        <div>
+            <h2>TomatoCare</h2>
+            <small data-i18n="brand.tagline">Plant Health Assistant</small>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="appSidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+</header>
+
+<main class="container">
+    <section class="profile-card">
+        <div class="profile-avatar-area">
+            <div class="profile-avatar" id="profileAvatar">
+                <span id="userInitial" aria-hidden="true">T</span>
+                <img id="profilePhotoImage" alt="" hidden>
+            </div>
+        </div>
+        <div class="profile-identity">
+            <span class="profile-label" data-i18n="account.profile">Profil</span>
+            <h1 id="profileName">-</h1>
+            <p id="profileEmail">-</p>
+            <input id="profilePhotoInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+            <div class="profile-photo-controls">
+                <button type="button" class="secondary-button profile-photo-button profile-photo-upload" id="chooseProfilePhoto">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8a2 2 0 0 1 2-2h2l1.4-2h5.2L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg>
+                    <span data-i18n="account.photoUpload">Unggah foto</span>
+                </button>
+                <button type="button" class="secondary-button profile-photo-button profile-photo-remove" id="removeProfilePhoto" hidden>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 14h10l1-14M9 7V4h6v3"/></svg>
+                    <span data-i18n="account.photoRemove">Hapus foto</span>
+                </button>
+            </div>
+            <div class="profile-photo-meta">
+                <small class="profile-photo-hint" data-i18n="account.photoHint">Foto disimpan lokal di perangkat ini.</small>
+                <p id="profilePhotoStatus" class="status-message" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="account-group">
+        <h2 data-i18n="account.section">Akun</h2>
+        <div class="account-card">
+            <button type="button" class="account-row account-button" id="toggleProfileForm" aria-expanded="false">
+                <span>
+                    <strong data-i18n="account.editProfile">Edit Profil</strong>
+                    <small data-i18n="account.editProfileHint">Perbarui nama yang ditampilkan.</small>
+                </span>
+                <svg class="row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <form id="profileForm" class="account-form" hidden>
+                <label for="profileNameInput" data-i18n="account.nameLabel">Nama</label>
+                <input id="profileNameInput" type="text" maxlength="60" required>
+                <button type="submit" class="primary-button" data-i18n="account.saveProfile">Simpan Profil</button>
+            </form>
+            <p id="profileStatus" class="status-message" role="status" aria-live="polite"></p>
+
+            <button type="button" class="account-row account-button" id="togglePasswordForm" aria-expanded="false">
+                <span>
+                    <strong data-i18n="account.changePassword">Ubah Password</strong>
+                    <small data-i18n="account.changePasswordHint">Ganti kata sandi akun Anda.</small>
+                </span>
+                <svg class="row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <form id="passwordForm" class="account-form" hidden>
+                <label for="oldPassword" data-i18n="account.oldPassword">Password Lama</label>
+                <input id="oldPassword" type="password" autocomplete="current-password" data-i18n-placeholder="account.oldPasswordPlaceholder" required>
+                <label for="newPassword" data-i18n="account.newPassword">Password Baru</label>
+                <input id="newPassword" type="password" minlength="6" autocomplete="new-password" data-i18n-placeholder="account.newPasswordPlaceholder" required>
+                <label for="confirmPassword" data-i18n="account.confirmPassword">Konfirmasi Password Baru</label>
+                <input id="confirmPassword" type="password" minlength="6" autocomplete="new-password" data-i18n-placeholder="account.confirmPasswordPlaceholder" required>
+                <button type="submit" class="primary-button" data-i18n="account.savePassword">Simpan Password Baru</button>
+            </form>
+            <p id="passwordStatus" class="status-message" role="status" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <section class="account-group">
+        <h2 data-i18n="account.settings">Pengaturan</h2>
+        <div class="account-card">
+            <label class="account-row setting-row" for="languageSelect">
+                <span>
+                    <strong data-i18n="account.language">Bahasa</strong>
+                    <small data-i18n="account.languageHint">Pilih bahasa untuk seluruh aplikasi.</small>
+                </span>
+                <select id="languageSelect">
+                    <option value="id" data-i18n="account.indonesian">Indonesia</option>
+                    <option value="en" data-i18n="account.english">English</option>
+                </select>
+            </label>
+            <label class="account-row setting-row" for="themeToggle">
+                <span>
+                    <strong data-i18n="account.darkMode">Mode Gelap</strong>
+                    <small data-i18n="account.darkModeHint">Gunakan tampilan gelap di seluruh halaman.</small>
+                </span>
+                <input id="themeToggle" class="theme-switch" type="checkbox" role="switch">
+            </label>
+            <label class="account-row setting-row" for="reminderIntervalSelect">
+                <span>
+                    <strong data-i18n="account.reminderTitle">Pengingat cek tanaman</strong>
+                    <small data-i18n="account.reminderHint">Pilih jadwal pemeriksaan rutin.</small>
+                </span>
+                <select id="reminderIntervalSelect">
+                    <option value="" data-i18n="account.reminderOff">Tidak aktif</option>
+                    <option value="3" data-i18n="account.reminderEvery3">Setiap 3 hari</option>
+                    <option value="7" data-i18n="account.reminderEvery7">Setiap 7 hari</option>
+                </select>
+            </label>
+            <p id="reminderNextLabel" class="setting-footnote"></p>
+            <label class="account-row setting-row" for="colorThemeSelect">
+                <span>
+                    <strong data-i18n="account.colorTheme">Tema warna</strong>
+                    <small data-i18n="account.colorThemeHint">Pilih aksen untuk seluruh halaman.</small>
+                </span>
+                <select id="colorThemeSelect">
+                    <option value="green" data-i18n="account.greenTheme">Hijau</option>
+                    <option value="tomato" data-i18n="account.tomatoTheme">Merah tomat</option>
+                </select>
+            </label>
+            <p id="settingsStatus" class="status-message settings-status" role="status" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <section class="account-group" id="gardenGroup">
+        <h2 data-i18n="account.garden">Kebun Saya</h2>
+        <div class="account-card info-card garden-feature-card">
+            <h3 data-i18n="account.myPlants">Tanaman saya</h3>
+            <p class="account-muted" data-i18n="account.plantsHint">Catat nama tanaman atau bedeng dan tanggal tanam.</p>
+            <form id="plantForm" class="feature-form">
+                <input id="plantId" type="hidden">
+                <label for="plantNameInput" data-i18n="account.plantName">Nama tanaman atau bedeng</label>
+                <input id="plantNameInput" type="text" maxlength="60" required>
+                <label for="plantDateInput" data-i18n="account.plantDate">Tanggal tanam</label>
+                <input id="plantDateInput" type="date" required>
+                <div class="feature-form-actions">
+                    <button type="submit" class="primary-button" id="plantSubmit" data-i18n="account.addPlant">Tambah tanaman</button>
+                    <button type="button" class="secondary-button" id="cancelPlantEdit" data-i18n="common.cancel" hidden>Batal</button>
+                </div>
+                <p id="plantStatus" class="status-message" role="status" aria-live="polite"></p>
+            </form>
+            <div id="plantList" class="feature-list"></div>
+        </div>
+
+        <div class="account-card info-card garden-feature-card">
+            <h3 data-i18n="account.gardenNotes">Catatan kebun</h3>
+            <p class="account-muted" data-i18n="account.notesHint">Simpan catatan bertanggal tentang kondisi tanaman.</p>
+            <form id="noteForm" class="feature-form">
+                <input id="noteId" type="hidden">
+                <label for="noteDateInput" data-i18n="account.noteDate">Tanggal catatan</label>
+                <input id="noteDateInput" type="date" required>
+                <label for="noteTextInput" data-i18n="account.noteText">Kondisi tanaman</label>
+                <textarea id="noteTextInput" rows="3" maxlength="1000" required data-i18n-placeholder="account.notePlaceholder"></textarea>
+                <div class="feature-form-actions">
+                    <button type="submit" class="primary-button" id="noteSubmit" data-i18n="account.saveNote">Simpan catatan</button>
+                    <button type="button" class="secondary-button" id="cancelNoteEdit" data-i18n="common.cancel" hidden>Batal</button>
+                </div>
+                <p id="noteStatus" class="status-message" role="status" aria-live="polite"></p>
+            </form>
+            <div id="noteList" class="feature-list"></div>
+        </div>
+
+    </section>
+
+    <section class="account-group" id="otherGroup">
+        <h2 data-i18n="account.other">Lainnya</h2>
+        <div class="account-card info-card">
+            <h3 data-i18n="account.appInfo">Tentang Aplikasi</h3>
+            <p class="account-muted" data-i18n="account.appDescription">Sistem pakar untuk membantu mengenali kemungkinan penyakit tanaman tomat berdasarkan gejala.</p>
+            <dl class="info-list">
+                <div><dt data-i18n="account.appName">Nama aplikasi</dt><dd>TomatoCare</dd></div>
+                <div><dt data-i18n="account.version">Versi</dt><dd>1.0</dd></div>
+                <div><dt data-i18n="account.method">Metode</dt><dd data-i18n="account.bayes">Teorema Bayes</dd></div>
+                <div><dt data-i18n="account.team">Tim pengembang</dt><dd data-i18n="account.teamValue">Tim pengembang TomatoCare</dd></div>
+                <div><dt data-i18n="account.source">Sumber data</dt><dd data-i18n="account.sourceValue">Data penyakit dan gejala TomatoCare; nilai probabilitas merupakan estimasi awal.</dd></div>
+            </dl>
+            <p class="account-note" data-i18n="account.indicative">Hasil diagnosis bersifat indikatif dan bukan pengganti pemeriksaan ahli pertanian.</p>
+        </div>
+        <div class="account-card info-card">
+            <h3 data-i18n="account.helpTitle">Cara menggunakan diagnosis</h3>
+            <ol class="help-steps">
+                <li data-i18n="account.helpStep1">Buka menu Diagnosis dari navigasi bawah.</li>
+                <li data-i18n="account.helpStep2">Pilih satu atau beberapa gejala yang terlihat pada tanaman.</li>
+                <li data-i18n="account.helpStep3">Tekan Mulai Diagnosis untuk melihat perkiraan penyakit dan persentasenya.</li>
+                <li data-i18n="account.helpStep4">Hasil pemeriksaan tersimpan di menu Riwayat.</li>
+            </ol>
+        </div>
+    </section>
+
+    <button type="button" class="logout-button" id="logoutButton" data-i18n="account.logout">Keluar</button>
+</main>
+
+<div class="modal-backdrop" id="logoutModal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="logoutTitle">
+        <div class="modal-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+        </div>
+        <h2 id="logoutTitle" data-i18n="account.logoutTitle">Keluar dari akun?</h2>
+        <p data-i18n="account.logoutText">Anda akan kembali ke halaman masuk. Data akun tetap tersimpan di perangkat ini.</p>
+        <div class="modal-actions">
+            <button type="button" class="secondary-button" id="cancelLogout" data-i18n="account.logoutCancel">Tetap di sini</button>
+            <button type="button" class="primary-button" id="confirmLogout" data-i18n="account.logoutConfirm">Ya, Keluar</button>
+        </div>
+    </section>
+</div>
+
+<button class="sidebar-backdrop" id="sidebarBackdrop" type="button" aria-label="Tutup menu" hidden></button>
+<nav class="bottom-nav" id="appSidebar" aria-label="Menu utama" aria-labelledby="sidebarBrand">
+    <a class="sidebar-brand" id="sidebarBrand" href="beranda.html" onclick="return checkPage('beranda.html')">
+        <span class="sidebar-logo-mark" aria-hidden="true">
+            <img src="images/farmer-cartoon.jpg" alt="">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8c-5.2 0-8 3.2-8 7a6 6 0 0 0 6 6h4a6 6 0 0 0 6-6c0-3.8-2.8-7-8-7Z"/><path d="M12 8c-1.6-2-3.6-2.7-5.5-2.4.7 2 2.5 3.2 5.5 3.2 1.6-2 3.6-2.7 5.5-2.4-.7 2-2.5 3.2-5.5 3.2"/></svg>
+        </span>
+        <span><strong>TomatoCare</strong><small data-i18n="brand.tagline">Plant Health Assistant</small></span>
+    </a>
+    <div class="sidebar-links">
+        <a href="beranda.html" onclick="return checkPage('beranda.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-7h6v7"/></svg><span data-i18n="nav.home">Beranda</span>
+        </a>
+        <a href="diagnosis.html" onclick="return checkPage('diagnosis.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v7l-4.5 7.5A2.3 2.3 0 0 0 7.5 21h9a2.3 2.3 0 0 0 2-3.5L14 10V3M8 16h8"/></svg><span data-i18n="nav.diagnosis">Diagnosis</span>
+        </a>
+        <a href="penyakit.html" onclick="return checkPage('penyakit.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-9 0-14 4-14 11a6 6 0 0 0 6 6c7 0 10-6 8-17Z"/><path d="M4 21c3-5 7-9 13-13"/></svg><span data-i18n="nav.diseases">Penyakit</span>
+        </a>
+        <a href="riwayat.html" onclick="return checkPage('riwayat.html')">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h6m-6 3h4"/></svg><span data-i18n="nav.history">Riwayat</span>
+        </a>
+        <a href="tentang.html" class="active" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span data-i18n="nav.account">Akun</span>
+        </a>
+    </div>
+    <div class="sidebar-footer">
+        <button type="button" class="sidebar-logout" id="sidebarLogout">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span data-i18n="account.logout">Keluar</span>
+        </button>
+    </div>
+</nav>
+
+<script src="js/lang.js"></script>
+<script src="js/akun.js"></script>
+<script src="js/navigation.js?v=20261226b"></script>
+<script src="js/reminder.js"></script>
+
+</body>
+</html>

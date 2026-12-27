@@ -1,0 +1,333 @@
+@media(min-width:900px){
+    .header{
+        padding-left:32px;
+        padding-right:32px;
+        padding-left:max(32px,calc((100% - 1220px)/2 + 32px));
+        padding-right:max(32px,calc((100% - 1220px)/2 + 32px));
+    }
+
+    body:not(.login-page) .container{
+        width:100%;
+        max-width:1220px;
+        padding:36px 32px 48px;
+    }
+
+    .login-page{
+        display:grid;
+        align-content:center;
+        justify-items:center;
+        padding:42px 32px;
+    }
+
+    .login-page .container{
+        display:grid;
+        width:calc(100vw - 64px);
+        max-width:1080px;
+        grid-template-columns:minmax(280px,.85fr) minmax(420px,1.15fr);
+        align-items:center;
+        gap:0 72px;
+    }
+
+    .login-page .logo{
+        grid-column:1;
+        grid-row:1 / span 2;
+        margin:0;
+        text-align:left;
+    }
+
+    .login-page .logo-icon{
+        width:88px;
+        height:88px;
+        margin:0;
+    }
+
+    .login-page .logo h1{
+        margin-top:22px;
+        font-size:38px;
+    }
+
+    .login-page .logo p{
+        max-width:300px;
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .login-page .form-box{
+        grid-column:2;
+        grid-row:1;
+        width:100%;
+        padding:34px;
+    }
+
+    .login-page #registerBox{
+        grid-row:1;
+    }
+
+    .login-page .footer{
+        grid-column:1 / -1;
+        margin-top:28px;
+    }
+
+    .home-page .container{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:start;
+        gap:20px;
+    }
+
+    body.home-page .container{
+        padding-top:24px;
+        padding-bottom:32px;
+    }
+
+    .home-page .welcome,
+    .home-page .welcome + .section,
+    .home-page .diagnosis-banner{
+        grid-column:1 / -1;
+        margin-bottom:0;
+    }
+
+    .home-page .welcome{
+        min-height:185px;
+        padding:34px 38px;
+    }
+
+    .home-page .welcome h1{
+        font-size:34px;
+    }
+
+    .home-page .welcome p{
+        max-width:480px;
+        font-size:14px;
+    }
+
+    .home-page .tomato-illustration{
+        margin-right:12px;
+        font-size:92px;
+    }
+
+    .home-page .section{
+        margin-bottom:0;
+    }
+
+    .home-page .diagnosis-banner{
+        min-height:190px;
+        padding:32px;
+    }
+
+    .home-page .banner-content h2{
+        max-width:680px;
+        font-size:25px;
+    }
+
+    .home-page .banner-content p{
+        max-width:650px;
+        font-size:13px;
+    }
+
+    .home-page .banner-icon{
+        margin-right:16px;
+        font-size:68px;
+    }
+
+    .home-page .diagnosis-banner + .section{
+        grid-column:1;
+    }
+
+    .home-page .tips{
+        grid-column:2;
+        align-self:start;
+        margin:42px 0 0;
+        padding:20px;
+    }
+
+    .home-page .tips p{
+        font-size:13px;
+    }
+
+    .home-page .menu-grid{
+        gap:16px;
+    }
+
+    .home-page .menu-card{
+        min-height:155px;
+        padding:21px;
+    }
+
+    body.diagnosis-page .container{
+        max-width:1160px;
+    }
+
+    .diagnosis-page #daftarGejala{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:14px;
+    }
+
+    .diagnosis-page .gejala-item{
+        min-height:84px;
+        margin:0;
+        padding:18px;
+    }
+
+    .diagnosis-page .btn{
+        max-width:380px;
+        margin-top:24px;
+    }
+
+    .diagnosis-page #hasilIsi{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:12px;
+    }
+
+    .diagnosis-page .hasil-card{
+        margin:0;
+    }
+
+    .diagnosis-page .peringatan{
+        grid-column:1 / -1;
+    }
+
+    body.diseases-page .container{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:start;
+        gap:0 24px;
+        max-width:1220px;
+    }
+
+    .diseases-page .page-heading,
+    .diseases-page .summary,
+    .diseases-page .section-heading,
+    .diseases-page .search-box,
+    .diseases-page .prevention-section,
+    .diseases-page .disease-list,
+    .diseases-page .empty{
+        grid-column:1 / -1;
+    }
+
+    .diseases-page .search-box{
+        max-width:620px;
+    }
+
+    .diseases-page .disease-list{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:16px;
+    }
+
+    .diseases-page .disease-card{
+        height:100%;
+    }
+
+    .diseases-page .prior-info,
+    .diseases-page .note{
+        margin-top:22px;
+    }
+
+    body.history-page .container{
+        max-width:1040px;
+    }
+
+    .history-page #daftarRiwayat{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:16px;
+    }
+
+    .history-page .history-card{
+        margin:0;
+    }
+
+    .history-page .delete-btn{
+        max-width:360px;
+    }
+
+    .account-page .container{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:start;
+        gap:12px 26px;
+        width:calc(100% - 64px);
+        max-width:1220px;
+    }
+
+    .account-page .profile-card,
+    .account-page .logout-button{
+        grid-column:1 / -1;
+        min-width:0;
+    }
+
+    .account-page .profile-card{
+        min-height:180px;
+        margin-bottom:0;
+        padding:32px;
+        border-radius:24px;
+    }
+
+    .account-page .profile-avatar{
+        width:82px;
+        height:82px;
+        font-size:30px;
+    }
+
+    .account-page .profile-identity h1{
+        font-size:27px;
+    }
+
+    .account-page .profile-identity p{
+        font-size:13px;
+    }
+
+    .account-page .account-group{
+        width:100%;
+        min-width:0;
+        margin-bottom:14px;
+    }
+
+    .account-page .profile-card + .account-group{
+        grid-column:1;
+    }
+
+    .account-page .profile-card + .account-group + .account-group{
+        grid-column:2;
+    }
+
+    .account-page .profile-card + .account-group + .account-group + .account-group{
+        display:grid;
+        grid-column:1 / -1;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:0 22px;
+    }
+
+    .account-page .profile-card + .account-group + .account-group + .account-group > h2{
+        grid-column:1 / -1;
+    }
+
+    .account-page .logout-button{
+        width:260px;
+        justify-self:center;
+    }
+}
+
+@media(min-width:900px){
+    body:not(.login-page) .header{
+        padding-left:32px;
+        padding-right:32px;
+    }
+
+    body:not(.login-page) .container{
+        width:calc(100% - 32px);
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    body.account-page:not(.login-page) .container{
+        width:100%;
+        max-width:1220px;
+        margin-left:auto;
+        margin-right:auto;
+        padding:36px 32px 48px;
+    }
+}

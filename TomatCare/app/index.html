@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102c22">
+<title data-i18n="page.login">Masuk - TomatoCare</title>
+<link rel="stylesheet" href="css/login.css?v=20261227c">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/desktop.css?v=20261226e">
+<link rel="stylesheet" href="css/modern.css?v=20261226f">
+<link rel="stylesheet" href="css/forest-theme.css?v=20261227l">
+<script src="js/account-data.js"></script>
+<script src="js/theme.js"></script>
+</head>
+<body class="login-page">
+
+<div class="container">
+
+    <div class="logo">
+        <div class="logo-icon" aria-hidden="true">
+            <img src="images/farmer-cartoon.jpg" alt="" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 8c-5.2 0-8 3.2-8 7a6 6 0 0 0 6 6h4a6 6 0 0 0 6-6c0-3.8-2.8-7-8-7Z"/>
+                <path d="M12 8c-1.6-2-3.6-2.7-5.5-2.4.7 2 2.5 3.2 5.5 3.2 1.6-2 3.6-2.7 5.5-2.4-.7 2-2.5 3.2-5.5 3.2"/>
+            </svg>
+        </div>
+        <h1>TomatoCare</h1>
+        <p data-i18n="login.tagline">Sistem Pakar Diagnosis Tanaman Tomat</p>
+    </div>
+
+    <div class="form-box" id="loginBox">
+
+        <h2 data-i18n="login.welcome">Selamat Datang!</h2>
+        <p class="subtitle" data-i18n="login.subtitle">Silakan masuk ke akun Anda.</p>
+
+        <form id="loginForm">
+
+            <label for="loginEmail" data-i18n="common.email">Email</label>
+            <input type="email" id="loginEmail"
+            data-i18n-placeholder="login.emailPlaceholder" placeholder="Masukkan email" required>
+
+            <label for="loginPassword" data-i18n="common.password">Kata Sandi</label>
+            <input type="password" id="loginPassword"
+            data-i18n-placeholder="login.passwordPlaceholder" placeholder="Masukkan kata sandi" required>
+
+            <div class="forgot">
+                <a href="#" id="forgotBtn" data-i18n="login.forgot">Lupa kata sandi?</a>
+            </div>
+
+            <button type="submit" class="btn">
+                <span data-i18n="login.submit">Masuk</span>
+            </button>
+
+        </form>
+
+        <p class="switch">
+            <span data-i18n="login.noAccount">Belum memiliki akun?</span>
+            <a href="#" id="showRegister" data-i18n="login.registerLink">Daftar sekarang</a>
+        </p>
+
+    </div>
+
+    <div class="form-box hidden" id="recoveryBox">
+        <h2 data-i18n="recovery.title">Atur Ulang Kata Sandi</h2>
+        <p class="subtitle" data-i18n="recovery.subtitle">Buat kata sandi baru untuk akun Anda di perangkat ini.</p>
+        <p class="recovery-note" data-i18n="recovery.offlineNote">Pemulihan dilakukan secara lokal. Tidak ada email atau kode verifikasi yang dikirim.</p>
+
+        <form id="recoveryForm">
+            <label for="recoveryName" data-i18n="recovery.name">Nama saat mendaftar</label>
+            <input type="text" id="recoveryName" autocomplete="name"
+            data-i18n-placeholder="recovery.namePlaceholder" placeholder="Masukkan nama terdaftar" required>
+
+            <label for="recoveryEmail" data-i18n="common.email">Email</label>
+            <input type="email" id="recoveryEmail" autocomplete="email"
+            data-i18n-placeholder="login.emailPlaceholder" placeholder="Masukkan email" required>
+
+            <label for="recoveryPassword" data-i18n="recovery.newPassword">Kata sandi baru</label>
+            <input type="password" id="recoveryPassword" autocomplete="new-password" minlength="6"
+            data-i18n-placeholder="register.passwordHint" placeholder="Minimal 6 karakter" required>
+
+            <label for="recoveryConfirm" data-i18n="recovery.confirmPassword">Konfirmasi kata sandi baru</label>
+            <input type="password" id="recoveryConfirm" autocomplete="new-password" minlength="6"
+            data-i18n-placeholder="register.confirmPlaceholder" placeholder="Ulangi kata sandi" required>
+
+            <button type="submit" class="btn">
+                <span data-i18n="recovery.submit">Simpan Kata Sandi Baru</span>
+            </button>
+        </form>
+
+        <p class="switch">
+            <span data-i18n="recovery.remember">Ingat kata sandi?</span>
+            <a href="#" id="showLoginFromRecovery" data-i18n="recovery.back">Kembali ke Masuk</a>
+        </p>
+    </div>
+
+    <div class="form-box hidden" id="registerBox">
+
+        <h2 data-i18n="register.title">Buat Akun</h2>
+        <p class="subtitle" data-i18n="register.subtitle">Daftar untuk menggunakan TomatoCare.</p>
+
+        <form id="registerForm">
+
+            <label for="regName" data-i18n="common.name">Nama Lengkap</label>
+            <input type="text" id="regName"
+            data-i18n-placeholder="register.namePlaceholder" placeholder="Masukkan nama lengkap" required>
+
+            <label for="regEmail" data-i18n="common.email">Email</label>
+            <input type="email" id="regEmail"
+            data-i18n-placeholder="login.emailPlaceholder" placeholder="Masukkan email" required>
+
+            <label for="regPassword" data-i18n="common.password">Kata Sandi</label>
+            <input type="password" id="regPassword"
+            data-i18n-placeholder="register.passwordHint" placeholder="Minimal 6 karakter" minlength="6" required>
+
+            <label for="regConfirm" data-i18n="register.confirm">Konfirmasi Kata Sandi</label>
+            <input type="password" id="regConfirm"
+            data-i18n-placeholder="register.confirmPlaceholder" placeholder="Ulangi kata sandi" minlength="6" required>
+
+            <button type="submit" class="btn">
+                <span data-i18n="register.submit">Daftar Akun</span>
+            </button>
+
+        </form>
+
+        <p class="switch">
+            <span data-i18n="register.hasAccount">Sudah memiliki akun?</span>
+            <a href="#" id="showLogin" data-i18n="register.loginLink">Masuk sekarang</a>
+        </p>
+
+    </div>
+
+    <div class="footer">
+        <span data-i18n="login.copyright">© 2026 TomatoCare. All Rights Reserved.</span>
+    </div>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="js/lang.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

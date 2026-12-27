@@ -1,0 +1,1467 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root{
+    color-scheme:dark;
+    --green-900:#e5f2e8;
+    --green-700:#8dce9a;
+    --green-100:#1b4930;
+    --tomato:#8dce9a;
+    --bg:#0b2619;
+    --surface:#123a27;
+    --text:#e5f0e7;
+    --muted:#b3c8b8;
+    --border:#2b553b;
+    --shadow:0 10px 28px #00000038;
+}
+
+html.dark-theme{
+    color-scheme:dark;
+    --bg:#06180f;
+    --surface:#0c291a;
+    --text:#e2eee5;
+    --muted:#a9bfaf;
+    --border:#1c402b;
+    --green-900:#e2eee5;
+    --green-700:#87c794;
+    --green-100:#153720;
+    --tomato:#87c794;
+    --shadow:0 10px 28px #00000050;
+}
+
+body,
+.login-page{
+    background:var(--bg);
+    color:var(--text);
+}
+
+h1,
+h2,
+h3,
+h4{
+    color:var(--green-900);
+}
+
+.heading h1,
+.page-heading h1,
+.section-title h3,
+.section-heading h3,
+.history-heading h3,
+.history-top h3,
+.empty h3,
+.disease-title h3,
+.prior-info h3,
+.account-group>h2,
+.account-card h3,
+#hasil h2,
+.form-box h2,
+.tips h3{
+    color:var(--green-900);
+}
+
+.heading>span,
+.eyebrow,
+.profile-label{
+    color:#a1d9ac;
+}
+
+p,
+label,
+.account-row,
+.account-form label{
+    color:var(--muted);
+}
+
+.heading p,
+.page-heading p,
+.empty p,
+.history-card p,
+.disease-title p,
+.disease-description,
+.disease-footer small,
+.prior-info p,
+.prior-info small,
+.account-muted,
+.help-steps,
+.info-list dt,
+.login-page .logo p,
+.login-page .subtitle,
+.login-page .switch,
+.login-page .footer{
+    color:var(--muted);
+}
+
+a{
+    color:#a5dcb0;
+}
+
+.header{
+    background:#103823;
+}
+
+.welcome,
+.profile-card{
+    border-color:#2c6842;
+    background:linear-gradient(130deg,#1b5936,#0b2619);
+}
+
+.diagnosis-banner{
+    border-color:#2b6040;
+    background:linear-gradient(125deg,#17442c,#103622);
+}
+
+.banner-content h2,
+.banner-content p,
+.info b,
+.info p,
+.summary h3,
+.summary p{
+    color:var(--text);
+}
+
+.stat-card,
+.menu-card,
+.tips,
+.disease-card,
+.history-card,
+.empty,
+.prior-info,
+.account-card,
+#hasil,
+.form-box,
+.account-form,
+.modal-card,
+.search-box{
+    border-color:var(--border);
+    background:var(--surface);
+    color:var(--text);
+    box-shadow:var(--shadow);
+}
+
+.info,
+.summary{
+    border-color:#2b6040;
+    background:#153e29;
+}
+
+.stat-icon,
+.menu-icon,
+.summary-icon,
+.info>svg,
+.summary>svg,
+.summary>span,
+.banner-icon,
+.tips-icon,
+.disease-icon{
+    background:#1b4930;
+    color:#a1d9ac;
+}
+
+.stat-icon.orange,
+.stat-icon.red,
+.stat-icon.blue,
+.menu-icon.orange,
+.menu-icon.red,
+.menu-icon.blue{
+    background:#1b4930;
+    color:#a1d9ac;
+}
+
+.section-title span,
+.section-heading span,
+.history-heading span,
+.history-top span,
+#jumlahDipilih,
+.code,
+.prior{
+    background:#1b4930;
+    color:#a1d9ac;
+}
+
+.gejala-item{
+    border-color:var(--border);
+    background:var(--surface);
+}
+
+.gejala-item p,
+.disease-description,
+.disease-title p,
+.history-card p,
+.prior-info p,
+.prior-info small,
+.account-muted,
+.help-steps{
+    color:var(--muted);
+}
+
+.gejala-item:has(input:checked){
+    border-color:#75b985;
+    background:#1a4930;
+    box-shadow:0 0 0 2px #75b98535;
+}
+
+.hasil-card,
+.history-card .result{
+    border-color:#2c6040;
+    background:#173f2a;
+}
+
+.hasil-card p,
+.history-card .result{
+    color:#d8eadc;
+}
+
+.probabilitas,
+.prior-bar{
+    background:#294b36;
+}
+
+.probabilitas div,
+.prior-bar div{
+    background:linear-gradient(90deg,#398653,#79bd86);
+}
+
+.disease-footer,
+.data-row,
+.info-list>div,
+.account-row{
+    border-color:var(--border);
+}
+
+.note,
+.account-note{
+    border-color:#3a704a;
+    background:#19452e;
+    color:#d8eadc;
+    box-shadow:none;
+}
+
+.note strong,
+.note p,
+.account-note{
+    color:#d8eadc;
+}
+
+.note{
+    border-left-color:#77bd86;
+}
+
+.account-note{
+    border-left-color:#77bd86;
+}
+
+.account-row strong,
+.account-card h3,
+.info-card h3,
+.info-list dd{
+    color:#dceee0;
+}
+
+.status-message{
+    color:#a1d9ac;
+}
+
+#profileStatus,
+#passwordStatus{
+    margin-top:0;
+    padding:0 16px 13px;
+}
+
+.account-form,
+.account-form input,
+.login-page input,
+input,
+select,
+textarea{
+    border-color:var(--border);
+    background:#0f3322;
+    color:var(--text);
+}
+
+.setting-row select,
+select{
+    border-color:var(--border);
+    background-color:#0f3322;
+    color:var(--text);
+}
+
+select option{
+    background:#123a27;
+    color:#e5f0e7;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#9bb3a1;
+}
+
+.account-form label,
+.login-page label,
+.login-page .form-box h2,
+.login-page .logo h1{
+    color:var(--text);
+}
+
+.account-button:active{
+    background:#1b4930;
+}
+
+.row-arrow{
+    color:#a1d9ac;
+}
+
+.empty a,
+.btn-diagnosis,
+.primary-button,
+.btn,
+.toast{
+    background:#246b45;
+    color:#f0f7f1;
+}
+
+.empty a:hover,
+.btn-diagnosis:hover,
+.primary-button:hover,
+.btn:hover{
+    background:#2d7a50;
+}
+
+.secondary-button{
+    border-color:#356448;
+    background:#19452e;
+    color:#e0eee3;
+}
+
+.logout-button,
+.delete-btn{
+    border-color:#3a704a;
+    background:#19452e;
+    color:#dceee0;
+}
+
+.theme-switch{
+    background:#315c40;
+}
+
+.theme-switch:checked{
+    background:#3f8755;
+}
+
+.login-page{
+    background:radial-gradient(ellipse at 50% 0,#17452d 0,transparent 46%),var(--bg);
+}
+
+.login-page .logo p,
+.login-page .subtitle,
+.login-page .switch,
+.login-page .footer{
+    color:var(--muted);
+}
+
+.login-page .logo-icon{
+    border-color:#356448;
+    background:#17452d;
+    color:#a1d9ac;
+}
+
+.login-page .recovery-note{
+    border-color:var(--border);
+    background:var(--surface);
+    color:var(--muted);
+}
+
+.sidebar-backdrop{
+    background:#03140dbd;
+}
+
+.bottom-nav{
+    border-right-color:var(--border);
+    background:var(--surface);
+    box-shadow:8px 0 28px #00000030;
+}
+
+.sidebar-brand{
+    color:var(--text);
+}
+
+.sidebar-brand small{
+    color:var(--muted);
+}
+
+.sidebar-logo-mark{
+    background:#1b4930;
+    color:#a1d9ac;
+}
+
+.bottom-nav a{
+    color:var(--muted);
+}
+
+.bottom-nav a.active{
+    background:#1b4930;
+    color:#a1d9ac;
+}
+
+.sidebar-footer{
+    border-color:var(--border);
+}
+
+.sidebar-logout{
+    color:#d8eadc;
+}
+
+.sidebar-logout:hover{
+    background:#1b4930;
+}
+
+.modal-backdrop{
+    background:#03140dbd;
+}
+
+html.dark-theme body,
+html.dark-theme .login-page{
+    background:var(--bg);
+    color:var(--text);
+}
+
+html.dark-theme .header{
+    background:#081e13;
+}
+
+html.dark-theme .bottom-nav{
+    border-right-color:var(--border);
+    background:var(--surface);
+}
+
+html.dark-theme .sidebar-brand,
+html.dark-theme .bottom-nav a,
+html.dark-theme .sidebar-logout{
+    color:var(--text);
+}
+
+html.dark-theme .sidebar-brand small{
+    color:var(--muted);
+}
+
+html.dark-theme .sidebar-logo-mark,
+html.dark-theme .bottom-nav a.active,
+html.dark-theme .sidebar-logout:hover{
+    background:#153720;
+    color:#a1d4aa;
+}
+
+html.dark-theme .stat-card,
+html.dark-theme .menu-card,
+html.dark-theme .tips,
+html.dark-theme .history-card,
+html.dark-theme .empty,
+html.dark-theme .form-box,
+html.dark-theme .disease-card,
+html.dark-theme .prior-info,
+html.dark-theme .gejala-item,
+html.dark-theme .account-card,
+html.dark-theme #hasil,
+html.dark-theme .modal-card{
+    border-color:var(--border);
+    background:var(--surface);
+    color:var(--text);
+}
+
+html.dark-theme .info,
+html.dark-theme .summary,
+html.dark-theme .hasil-card,
+html.dark-theme .history-card .result,
+html.dark-theme .account-form,
+html.dark-theme .search-box{
+    border-color:#28563a;
+    background:#123522;
+}
+
+html.dark-theme .note,
+html.dark-theme .account-note{
+    border-color:#315f40;
+    background:#153a25;
+    color:#d4e7d8;
+}
+
+html.dark-theme .note strong,
+html.dark-theme .note p,
+html.dark-theme .account-note,
+html.dark-theme .help-steps,
+html.dark-theme .prior-info p,
+html.dark-theme .prior-info small,
+html.dark-theme .history-card p,
+html.dark-theme .account-muted{
+    color:var(--muted);
+}
+
+html.dark-theme .status-message{
+    color:#a1d4aa;
+}
+
+html.dark-theme .delete-btn,
+html.dark-theme .logout-button,
+html.dark-theme .secondary-button{
+    border-color:#315f40;
+    background:#153a25;
+    color:#dceee0;
+}
+
+html.dark-theme .account-button,
+html.dark-theme .account-form input,
+html.dark-theme input,
+html.dark-theme select,
+html.dark-theme textarea{
+    border-color:var(--border);
+    background:#0a2416;
+    color:var(--text);
+}
+
+html.dark-theme .setting-row select,
+html.dark-theme select option{
+    background:#0a2416;
+    color:var(--text);
+}
+
+html.dark-theme .account-button:active,
+html.dark-theme .gejala-item:has(input:checked){
+    border-color:#6eae7c;
+    background:#153a25;
+}
+
+html.dark-theme .section-title span,
+html.dark-theme .section-heading span,
+html.dark-theme .history-heading span,
+html.dark-theme .history-top span,
+html.dark-theme #jumlahDipilih,
+html.dark-theme .code,
+html.dark-theme .prior{
+    background:#153a25;
+    color:#a1d4aa;
+}
+
+html.dark-theme .profile-card,
+html.dark-theme .welcome{
+    background:linear-gradient(130deg,#16472d,#081e13);
+}
+
+html.dark-theme .heading h1,
+html.dark-theme .page-heading h1,
+html.dark-theme .section-title h3,
+html.dark-theme .section-heading h3,
+html.dark-theme .history-heading h3,
+html.dark-theme .history-top h3,
+html.dark-theme .empty h3,
+html.dark-theme .disease-title h3,
+html.dark-theme .prior-info h3,
+html.dark-theme .account-group>h2,
+html.dark-theme .account-card h3,
+html.dark-theme #hasil h2,
+html.dark-theme .form-box h2,
+html.dark-theme .tips h3{
+    color:var(--green-900);
+}
+
+html.dark-theme .heading p,
+html.dark-theme .page-heading p,
+html.dark-theme .empty p,
+html.dark-theme .history-card p,
+html.dark-theme .disease-title p,
+html.dark-theme .disease-description,
+html.dark-theme .prior-info p,
+html.dark-theme .prior-info small,
+html.dark-theme .account-muted,
+html.dark-theme .help-steps,
+html.dark-theme .info-list dt,
+html.dark-theme .login-page .logo p,
+html.dark-theme .login-page .subtitle,
+html.dark-theme .login-page .switch,
+html.dark-theme .login-page .footer{
+    color:var(--muted);
+}
+
+html.dark-theme .empty a,
+html.dark-theme .btn-diagnosis,
+html.dark-theme .primary-button,
+html.dark-theme .btn{
+    background:#205f3c;
+    color:#f0f7f1;
+}
+
+html.dark-theme .modal-backdrop{
+    background:#020b07d9;
+}
+
+.setting-footnote{
+    margin:0;
+    padding:0 16px 12px;
+    color:var(--muted);
+    font-size:11px;
+}
+
+.feature-form{
+    display:grid;
+    gap:8px;
+    margin:14px 0;
+}
+
+.feature-form label{
+    color:var(--text);
+    font-size:12px;
+    font-weight:700;
+}
+
+.feature-form input:not([type="hidden"]):not([type="radio"]),
+.feature-form textarea{
+    width:100%;
+    min-height:42px;
+    padding:10px 12px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    background:#0f3322;
+    color:var(--text);
+    font:inherit;
+    font-size:13px;
+}
+
+.feature-form textarea{
+    min-height:84px;
+    resize:vertical;
+}
+
+.feature-form-actions,
+.feature-item-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.feature-form .primary-button,
+.feature-form .secondary-button,
+.feature-item-actions button{
+    min-height:38px;
+    padding:9px 12px;
+}
+
+.feature-list{
+    display:grid;
+    gap:10px;
+}
+
+.feature-item{
+    padding:13px;
+    border:1px solid var(--border);
+    border-radius:12px;
+    background:#153e29;
+}
+
+.feature-item h4{
+    margin-bottom:5px;
+    color:var(--text);
+    font-size:14px;
+}
+
+.feature-item p,
+.feature-item time,
+.feature-empty{
+    display:block;
+    margin:4px 0;
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.55;
+}
+
+.feature-note-text{
+    white-space:pre-wrap;
+    overflow-wrap:anywhere;
+}
+
+.feature-item-actions{
+    margin-top:10px;
+}
+
+.feature-item-actions .delete-btn{
+    min-height:38px;
+}
+
+.global-reminder{
+    display:flex;
+    max-width:1220px;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    margin:18px auto 0;
+    padding:15px 18px;
+    border:1px solid #3a704a;
+    border-radius:14px;
+    background:#19452e;
+    box-shadow:var(--shadow);
+}
+
+.global-reminder strong{
+    color:var(--text);
+    font-size:14px;
+}
+
+.global-reminder p{
+    margin-top:4px;
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.5;
+}
+
+.global-reminder.is-error{
+    border-color:#a34a4e;
+    background:#532a2d;
+}
+
+.reminder-done{
+    flex:none;
+    min-height:40px;
+    padding:9px 13px;
+    border:0;
+    border-radius:10px;
+    background:#246b45;
+    color:#fff;
+    font:inherit;
+    font-size:12px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+html.tomato-red-theme{
+    --green-900:#fff0f1;
+    --green-700:#ff9ba3;
+    --green-100:#5b252d;
+    --tomato:#ff8b95;
+    --bg:#2a1216;
+    --surface:#3a1a20;
+    --text:#fff1f2;
+    --muted:#e3c4c8;
+    --border:#633039;
+    --shadow:0 10px 28px #00000048;
+}
+
+html.dark-theme.tomato-red-theme{
+    --bg:#1a090c;
+    --surface:#290f13;
+    --green-100:#451b21;
+    --border:#4d252c;
+    --shadow:0 10px 28px #00000060;
+}
+
+html.tomato-red-theme body,
+html.tomato-red-theme .login-page{
+    background:var(--bg);
+}
+
+html.tomato-red-theme .header{
+    background:#491d24;
+}
+
+html.tomato-red-theme .welcome,
+html.tomato-red-theme .profile-card{
+    border-color:#79404a;
+    background:linear-gradient(130deg,#74313b,#2a1216);
+}
+
+html.tomato-red-theme .diagnosis-banner,
+html.tomato-red-theme .info,
+html.tomato-red-theme .summary,
+html.tomato-red-theme .hasil-card,
+html.tomato-red-theme .history-card .result,
+html.tomato-red-theme .account-form,
+html.tomato-red-theme .search-box,
+html.tomato-red-theme .feature-item{
+    border-color:#633039;
+    background:#492127;
+}
+
+html.tomato-red-theme .stat-icon,
+html.tomato-red-theme .menu-icon,
+html.tomato-red-theme .summary-icon,
+html.tomato-red-theme .info>svg,
+html.tomato-red-theme .summary>svg,
+html.tomato-red-theme .summary>span,
+html.tomato-red-theme .banner-icon,
+html.tomato-red-theme .tips-icon,
+html.tomato-red-theme .disease-icon,
+html.tomato-red-theme .section-title span,
+html.tomato-red-theme .section-heading span,
+html.tomato-red-theme .history-heading span,
+html.tomato-red-theme .history-top span,
+html.tomato-red-theme #jumlahDipilih,
+html.tomato-red-theme .code,
+html.tomato-red-theme .prior,
+html.tomato-red-theme .sidebar-logo-mark,
+html.tomato-red-theme .bottom-nav a.active,
+html.tomato-red-theme .sidebar-logout:hover{
+    background:#5b252d;
+}
+
+html.tomato-red-theme .note,
+html.tomato-red-theme .account-note{
+    border-color:#79404a;
+    background:#492127;
+}
+
+html.tomato-red-theme .note,
+html.tomato-red-theme .account-note{
+    border-left-color:#ff8b95;
+}
+
+html.tomato-red-theme .gejala-item:has(input:checked),
+html.tomato-red-theme .account-button:active{
+    border-color:#ff9ba3;
+    background:#492127;
+}
+
+html.tomato-red-theme .empty a,
+html.tomato-red-theme .btn-diagnosis,
+html.tomato-red-theme .primary-button,
+html.tomato-red-theme .btn,
+html.tomato-red-theme .reminder-done{
+    background:#a83e4a;
+}
+
+html.tomato-red-theme .empty a:hover,
+html.tomato-red-theme .btn-diagnosis:hover,
+html.tomato-red-theme .primary-button:hover,
+html.tomato-red-theme .btn:hover{
+    background:#bd4a56;
+}
+
+html.tomato-red-theme .secondary-button,
+html.tomato-red-theme .logout-button,
+html.tomato-red-theme .delete-btn{
+    border-color:#79404a;
+    background:#492127;
+}
+
+html.tomato-red-theme .bottom-nav{
+    border-color:var(--border);
+    background:var(--surface);
+}
+
+html.tomato-red-theme .sidebar-footer,
+html.tomato-red-theme .disease-footer,
+html.tomato-red-theme .data-row,
+html.tomato-red-theme .info-list>div,
+html.tomato-red-theme .account-row{
+    border-color:var(--border);
+}
+
+html.tomato-red-theme .feature-form input:not([type="hidden"]):not([type="radio"]),
+html.tomato-red-theme .feature-form textarea,
+html.tomato-red-theme .account-button,
+html.tomato-red-theme input,
+html.tomato-red-theme select,
+html.tomato-red-theme textarea{
+    border-color:var(--border);
+    background:#2b1418;
+}
+
+html.tomato-red-theme .global-reminder{
+    border-color:#79404a;
+    background:#492127;
+}
+
+html.tomato-red-theme .global-reminder.is-error{
+    border-color:#a34a4e;
+    background:#532a2d;
+}
+
+html.dark-theme.tomato-red-theme .header{
+    background:#230d11;
+}
+
+html.dark-theme.tomato-red-theme .welcome,
+html.dark-theme.tomato-red-theme .profile-card{
+    background:linear-gradient(130deg,#4a1d24,#230d11);
+}
+
+html.dark-theme.tomato-red-theme .diagnosis-banner,
+html.dark-theme.tomato-red-theme .info,
+html.dark-theme.tomato-red-theme .summary,
+html.dark-theme.tomato-red-theme .hasil-card,
+html.dark-theme.tomato-red-theme .history-card .result,
+html.dark-theme.tomato-red-theme .account-form,
+html.dark-theme.tomato-red-theme .search-box,
+html.dark-theme.tomato-red-theme .feature-item{
+    border-color:var(--border);
+    background:var(--surface);
+}
+
+html.dark-theme.tomato-red-theme .stat-icon,
+html.dark-theme.tomato-red-theme .menu-icon,
+html.dark-theme.tomato-red-theme .summary-icon,
+html.dark-theme.tomato-red-theme .info>svg,
+html.dark-theme.tomato-red-theme .summary>svg,
+html.dark-theme.tomato-red-theme .summary>span,
+html.dark-theme.tomato-red-theme .banner-icon,
+html.dark-theme.tomato-red-theme .tips-icon,
+html.dark-theme.tomato-red-theme .disease-icon,
+html.dark-theme.tomato-red-theme .section-title span,
+html.dark-theme.tomato-red-theme .section-heading span,
+html.dark-theme.tomato-red-theme .history-heading span,
+html.dark-theme.tomato-red-theme .history-top span,
+html.dark-theme.tomato-red-theme #jumlahDipilih,
+html.dark-theme.tomato-red-theme .code,
+html.dark-theme.tomato-red-theme .prior,
+html.dark-theme.tomato-red-theme .sidebar-logo-mark,
+html.dark-theme.tomato-red-theme .bottom-nav a.active{
+    background:#451b21;
+}
+
+html.dark-theme.tomato-red-theme .note,
+html.dark-theme.tomato-red-theme .account-note,
+html.dark-theme.tomato-red-theme .secondary-button,
+html.dark-theme.tomato-red-theme .logout-button,
+html.dark-theme.tomato-red-theme .delete-btn{
+    border-color:var(--border);
+    background:#35151a;
+}
+
+html.dark-theme.tomato-red-theme .feature-form input:not([type="hidden"]):not([type="radio"]),
+html.dark-theme.tomato-red-theme .feature-form textarea,
+html.dark-theme.tomato-red-theme .account-button,
+html.dark-theme.tomato-red-theme input,
+html.dark-theme.tomato-red-theme select,
+html.dark-theme.tomato-red-theme textarea{
+    border-color:var(--border);
+    background:#1e0b0e;
+}
+
+body,
+body *{
+    color:#fff !important;
+}
+
+body *::placeholder,
+body *::marker{
+    color:#fff !important;
+}
+
+.account-page .profile-card{
+    position:relative;
+    isolation:isolate;
+    overflow:hidden;
+    gap:22px;
+    min-height:200px;
+    align-items:center;
+    padding:30px 38px;
+    border:1px solid #ffffff12;
+    border-radius:24px;
+}
+
+.account-page .profile-card::after{
+    position:absolute;
+    top:-115px;
+    right:6%;
+    width:230px;
+    height:230px;
+    border:1px solid #ffffff18;
+    border-radius:50%;
+    box-shadow:0 0 0 22px #ffffff08,0 0 0 46px #ffffff05;
+    content:"";
+    pointer-events:none;
+}
+
+.account-page .profile-avatar-area,
+.account-page .profile-identity{
+    position:relative;
+    z-index:1;
+}
+
+.account-page .profile-avatar-area{
+    width:96px;
+    flex:0 0 96px;
+}
+
+.account-page .profile-avatar{
+    width:88px;
+    height:88px;
+    border:3px solid #ffffffa8;
+    background:#ffffff20;
+    box-shadow:0 8px 22px #00000028;
+}
+
+.account-page .profile-identity{
+    flex:1;
+}
+
+.account-page .profile-label{
+    display:inline-block;
+    margin-bottom:2px;
+    color:#a9ddb4;
+    font-size:11px;
+    letter-spacing:.12em;
+}
+
+.account-page .profile-identity h1{
+    margin:4px 0 6px;
+    font-size:clamp(23px,2.5vw,31px);
+    line-height:1.15;
+}
+
+.account-page .profile-identity p{
+    margin-top:5px;
+    font-size:13px;
+}
+
+.account-page .account-group>h2{
+    display:flex;
+    min-height:32px;
+    align-items:center;
+    margin:0 2px 10px;
+    font-size:18px;
+    letter-spacing:-.01em;
+}
+
+.account-page .account-card{
+    border-radius:16px;
+    border-color:var(--border);
+    box-shadow:0 10px 24px #09170e12;
+}
+
+.account-page .account-row{
+    min-height:66px;
+    padding:14px 18px;
+    transition:background .16s ease;
+}
+
+.account-page .account-row strong{
+    font-size:14px;
+}
+
+.account-page .account-row small{
+    font-size:12px;
+}
+
+.account-page .account-button:hover,
+.account-page .account-button:focus-visible{
+    background:#ffffff08;
+}
+
+.account-page .setting-row select{
+    min-height:42px;
+    border-radius:10px;
+}
+
+.profile-photo-controls{
+    gap:10px;
+    margin-top:13px;
+}
+
+.profile-photo-button{
+    display:inline-flex;
+    width:auto;
+    min-width:118px;
+    min-height:40px;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:9px 13px;
+    border-radius:11px;
+    font-size:12px;
+    font-weight:700;
+    line-height:1.2;
+    transition:transform .18s ease,background .18s ease,border-color .18s ease;
+}
+
+.profile-photo-button[hidden]{
+    display:none;
+}
+
+.profile-photo-button svg{
+    width:16px;
+    height:16px;
+    flex:none;
+}
+
+.profile-photo-button:hover{
+    transform:translateY(-1px);
+}
+
+.profile-photo-button:focus-visible{
+    outline:2px solid #ffffff;
+    outline-offset:2px;
+}
+
+.profile-photo-upload{
+    border-color:#2e7d4f;
+    background:#2e7d4f;
+    color:#ffffff;
+    box-shadow:0 5px 14px #00000020;
+}
+
+.profile-photo-upload:hover{
+    background:#378d5b;
+}
+
+.profile-photo-remove{
+    border-color:#a94a50;
+    background:#55272c;
+    color:#ffffff;
+}
+
+.profile-photo-remove:hover{
+    background:#693137;
+}
+
+.profile-photo-meta{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:5px 12px;
+    margin-top:8px;
+}
+
+.profile-photo-hint{
+    margin:0;
+    color:var(--muted);
+    font-size:11px;
+}
+
+#profilePhotoStatus{
+    margin:0;
+    padding:0;
+    font-size:11px;
+}
+
+html.tomato-red-theme .profile-photo-upload{
+    border-color:#a83e4a;
+    background:#a83e4a;
+}
+
+html.tomato-red-theme .profile-photo-upload:hover{
+    background:#bd4a56;
+}
+
+@media(max-width:600px){
+    .account-page .profile-card{
+        gap:16px;
+        padding:20px;
+        min-height:0;
+        border-radius:18px;
+    }
+
+    .account-page .profile-avatar-area{
+        width:72px;
+        flex-basis:72px;
+    }
+
+    .account-page .profile-avatar{
+        width:64px;
+        height:64px;
+    }
+
+    .profile-photo-controls{
+        gap:7px;
+        margin-top:10px;
+    }
+
+    .profile-photo-button{
+        min-width:0;
+        min-height:36px;
+        flex:1 1 82px;
+        gap:6px;
+        padding:7px 8px;
+        font-size:10px;
+    }
+
+    .profile-photo-button svg{
+        width:14px;
+        height:14px;
+    }
+}
+
+@media(max-width:360px){
+    .account-page .profile-avatar-area{
+        width:64px;
+        flex-basis:64px;
+    }
+
+    .account-page .profile-avatar{
+        width:58px;
+        height:58px;
+    }
+}
+
+.disease-care{
+    margin:0 0 13px;
+    padding:10px 12px;
+    border:1px solid #2b6040;
+    border-radius:12px;
+    background:#0f3322;
+}
+
+.prevention-section{
+    border-color:#2b6040;
+    background:#153e29;
+}
+
+.prevention-section h3,
+.prevention-section h3 svg{
+    color:#e5f2e8;
+}
+
+.prevention-section li{
+    color:#c6d9ca;
+}
+
+.disease-care summary{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    color:#e5f2e8;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:700;
+    list-style:none;
+}
+
+.disease-care summary::-webkit-details-marker{
+    display:none;
+}
+
+.disease-care summary::after{
+    color:#a1d9ac;
+    content:"+";
+    font-size:18px;
+    line-height:1;
+}
+
+.disease-care[open] summary::after{
+    content:"âˆ’";
+}
+
+.disease-care-list{
+    margin:9px 0 0;
+    padding-left:19px;
+}
+
+.disease-care-list li{
+    margin:6px 0;
+    color:#c6d9ca;
+    font-size:11px;
+    line-height:1.55;
+}
+
+.disease-care-note{
+    margin:9px 0 0;
+    padding:8px 10px;
+    border-left:2px solid #77bd86;
+    border-radius:4px 8px 8px 4px;
+    background:#153e29;
+    color:#d8eadc;
+    font-size:10px;
+    line-height:1.55;
+}
+
+html.tomato-red-theme .disease-care{
+    border-color:#79404a;
+    background:#2b1418;
+}
+
+html.tomato-red-theme .prevention-section{
+    border-color:#633039;
+    background:#492127;
+}
+
+html.tomato-red-theme .prevention-section h3,
+html.tomato-red-theme .prevention-section h3 svg{
+    color:#ffecee;
+}
+
+html.tomato-red-theme .prevention-section li{
+    color:#efd5d8;
+}
+
+html.tomato-red-theme .disease-care summary::after{
+    color:#ff9ba3;
+}
+
+html.tomato-red-theme .disease-care-note{
+    border-left-color:#ff8b95;
+    background:#492127;
+}
+
+.account-page .profile-photo-controls{
+    display:grid;
+    width:100%;
+    max-width:640px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+}
+
+.account-page .profile-photo-button{
+    width:100%;
+    min-width:0;
+    min-height:44px;
+    padding:10px 12px;
+    white-space:normal;
+    text-align:center;
+}
+
+.account-page .setting-row select{
+    width:42%;
+    max-width:220px;
+    min-width:145px;
+    flex:0 1 220px;
+    margin:0;
+    padding:10px 12px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+}
+
+.account-page .account-row strong{
+    line-height:1.35;
+}
+
+.account-page .account-row small{
+    line-height:1.5;
+}
+
+.account-page #profileEmail{
+    margin-top:7px;
+    color:#e0eee4;
+    font-size:14px;
+    line-height:1.45;
+}
+
+@media(max-width:520px){
+    .account-page .setting-row{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .account-page .setting-row select{
+        width:100%;
+        max-width:none;
+        min-width:0;
+        flex:0 0 auto;
+    }
+}
+
+.login-page{
+    background-image:
+        linear-gradient(rgba(5,29,18,.56),rgba(5,29,18,.68)),
+        url("../images/tomato-garden-background.jpg") !important;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+
+.brand-icon,
+.sidebar-logo-mark,
+.login-page .logo-icon{
+    position:relative;
+    overflow:hidden;
+}
+
+.brand-icon img,
+.sidebar-logo-mark img,
+.login-page .logo-icon img{
+    position:absolute;
+    z-index:0;
+    inset:0;
+    display:block;
+    width:100%;
+    height:100%;
+    border-radius:inherit;
+    object-fit:cover;
+}
+
+.brand-icon::after,
+.sidebar-logo-mark::after,
+.login-page .logo-icon::after{
+    position:absolute;
+    right:2px;
+    bottom:2px;
+    width:18px;
+    height:18px;
+    z-index:1;
+    border:1px solid #fff;
+    border-radius:50%;
+    background-color:#fff;
+    background-image:url("../images/tomato-plant.svg");
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:13px 13px;
+    box-shadow:0 1px 4px #0005;
+    content:"";
+}
+
+.login-page .logo-icon::after{
+    right:4px;
+    bottom:4px;
+    width:27px;
+    height:27px;
+    background-size:20px 20px;
+}
+
+.brand-icon svg,
+.sidebar-logo-mark svg,
+.login-page .logo-icon svg{
+    display:none;
+}
+
+html body.home-page,
+html body.diagnosis-page,
+html body.diseases-page,
+html body.history-page,
+html body.account-page{
+    background-image:
+        linear-gradient(rgba(5,29,18,.66),rgba(5,29,18,.74)),
+        url("../images/tomato-soil-background.jpg") !important;
+    background-position:center !important;
+    background-repeat:no-repeat !important;
+    background-size:cover !important;
+    background-attachment:fixed !important;
+}
+
+body,
+button,
+input,
+select,
+textarea{
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    font-weight:400;
+}
+
+h1,
+h2{
+    font-weight:700;
+}
+
+h3,
+h4,
+.section-title h3,
+.section-heading h3,
+.history-heading h3,
+.disease-care summary{
+    font-weight:600;
+}
+
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.btn,
+.btn-diagnosis,
+.primary-button,
+.secondary-button,
+.delete-btn,
+.logout-button,
+.reminder-done,
+.profile-photo-button,
+.empty a,
+.bottom-nav a,
+.bottom-nav a.active{
+    font-weight:600;
+}
